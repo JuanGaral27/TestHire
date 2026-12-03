@@ -7,7 +7,7 @@
     "start": "node index.js",
     "dev": "node --watch index.js",
     "test": "node tests/app.test.js",
-    "postinstall": "node scripts/build/init.js"
+    "postinstall": "node scripts/builds/init.js"
   },
   "engines": {
     "node": ">=18"
