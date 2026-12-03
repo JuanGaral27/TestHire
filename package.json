@@ -10,7 +10,7 @@
     "test": "node --test tests/",
     "lint": "eslint .",
     "format": "prettier --write .",
-    "postinstall": "node scripts/builds/init.js"
+    "postinstall": "node scripts/dev/bootstrap.js"
   },
   "engines": {
     "node": ">=18",
