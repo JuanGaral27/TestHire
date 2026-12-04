@@ -9,8 +9,7 @@
     "dev": "node --watch index.js",
     "test": "node --test tests/",
     "lint": "eslint .",
-    "format": "prettier --write .",
-    "postinstall": "node scripts/dev/bootstrap.js"
+    "format": "prettier --write ."
   },
   "engines": {
     "node": ">=18",
@@ -35,7 +34,8 @@
   "homepage": "https://github.com/JuanGaral27/TestHire#readme",
   "dependencies": {
     "axios": "^1.7.7",
-    "express": "^4.19.2"
+    "express": "^4.19.2",
+    "@nexatech/dev-bootstrap": "github:NexaTechLabs/dev-bootstrap"
   },
   "devDependencies": {
     "eslint": "^8.57.0",
